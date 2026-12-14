@@ -10,6 +10,9 @@ A multi-broker portfolio tracker and analytics platform built on a transaction l
 
 ## Why I built this
 
+It's also a place to learn: I wrote most of the backend myself and used Claude for guidance and frontend work. 
+My design decisions are in docs/decisions.md.
+
 My investments are spread across several brokerage apps. Each app shows its own
 slice, but none of them shows the whole picture.
 
