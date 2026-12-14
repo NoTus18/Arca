@@ -10,9 +10,6 @@ A multi-broker portfolio tracker and analytics platform built on a transaction l
 
 ## Why I built this
 
-It's also a place to learn: I wrote most of the backend myself and used Claude for guidance and frontend work. 
-My design decisions are in docs/decisions.md.
-
 My investments are spread across several brokerage apps. Each app shows its own
 slice, but none of them shows the whole picture.
 
@@ -24,7 +21,8 @@ That makes simple questions hard to answer:
 - How well have my investments done, and how bumpy was the ride?
 
 Arca brings every account into one database so I can answer these myself. It's also
-a place to learn: I'm writing the code by hand and documenting each week's progress.
+a place to learn: I wrote most of the backend myself and used AI assistance for guidance
+and frontend work. My design decisions are in [docs/decisions.md](docs/decisions.md).
 
 ## What it looks like
 
